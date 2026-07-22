@@ -91,6 +91,10 @@
 - **Smoke test**: `llama-cli` loaded model, offloaded 29/29 layers to GPU, ran inference successfully
 - **Additional changes**: Removed `-maxrregcount=80` from CMAKE_CUDA_FLAGS, increased build parallelism to `-j4`
 
+### Build 17 — `--clear` flag added
+- **Scripts modified**: `fix_cuda10.sh` — added `--clear` flag that deletes `build/` and re-runs configure before building
+- **Usage**: `fix_cuda10.sh --clear`
+
 ---
 
 ## Scripts Modified

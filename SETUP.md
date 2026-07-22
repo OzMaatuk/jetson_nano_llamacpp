@@ -40,6 +40,8 @@ Host jetsonbox
    ssh jetsonbox 'bash ~/llama_build_scripts/fix_cuda10.sh'
    ```
 
+   Add `--clear` for a clean build (deletes `build/` and re-runs configure): `fix_cuda10.sh --clear`
+
 4. **Verify binaries:**
    ```bash
    ssh jetsonbox 'ls -la ~/llama-cpp-turboquant/build/bin/llama-cli ~/llama-cpp-turboquant/build/bin/llama-server'

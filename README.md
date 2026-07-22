@@ -2,7 +2,7 @@
 
 ## Overview
 
-Builds TheTom/llama-cpp-turboquant on a Jetson Nano running CUDA 10.2 / JetPack 4.x / SM 53 / GCC 8.5 / C++14.
+Builds TheTom/llama-cpp-turboquant on a Jetson Nano running CUDA 10.2 / JetPack 4.x / SM 53 / GCC 8.5 / C++14. and Qwen3 support.
 
 ## Prerequisites
 
@@ -37,6 +37,12 @@ Builds TheTom/llama-cpp-turboquant on a Jetson Nano running CUDA 10.2 / JetPack 
 
 ```bash
 ssh jetsonbox 'bash ~/llama_build_scripts/fix_cuda10.sh'
+```
+
+Add `--clear` for a clean build (deletes `build/` and re-runs configure):
+
+```bash
+ssh jetsonbox 'bash ~/llama_build_scripts/fix_cuda10.sh --clear'
 ```
 
 ## Output
